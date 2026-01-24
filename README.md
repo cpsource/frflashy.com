@@ -112,7 +112,7 @@ The site is proudly **"vibe-coded"**—built by intuition and curiosity with the
 ## 📧 Contact
 
 Questions, feedback, or just want to say hello?
-Reach out at: **frflashy001@gmail.com**
+Reach out at: **admin@frflashy.com**
 
 ---
 
